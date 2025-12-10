@@ -1,0 +1,60 @@
+{
+  "model_type": "RandomForestRegressor",
+  "prediction_horizon_seconds": 300,
+  "neighbor_radius_meters": 9260,
+  "n_features": 26,
+  "features": [
+    "own_north",
+    "own_east",
+    "own_sog",
+    "own_cog",
+    "own_v_north",
+    "own_v_east",
+    "avg_sog_history",
+    "course_stability",
+    "speed_change_rate",
+    "nearest_distance",
+    "nearest_sog",
+    "nearest_cog",
+    "relative_bearing_nearest",
+    "nearest_dcpa",
+    "nearest_tcpa",
+    "nearest_relative_speed",
+    "nearest_course_diff",
+    "nearest_is_head_on",
+    "nearest_is_crossing",
+    "nearest_is_give_way",
+    "num_neighbors",
+    "min_dcpa_neighborhood",
+    "min_tcpa_neighborhood",
+    "avg_distance_neighborhood",
+    "hour_of_day",
+    "day_of_week"
+  ],
+  "n_estimators": 200,
+  "max_depth": 20,
+  "training_date": "2025-12-10 14:56:52",
+  "num_vessels": 10,
+  "num_samples": 27862,
+  "test_metrics": {
+    "rmse_meters": 233.43315408680482,
+    "mae_meters": 82.22931890792944,
+    "median_error_meters": 10.038467050114022,
+    "p95_error_meters": 350.9861224285796,
+    "r2_north": 0.9472505877762603,
+    "r2_east": 0.9264313445607236
+  },
+  "baseline_comparison": {
+    "kinematic_rmse": 448.3463973423655,
+    "model_rmse": 233.43315408680482,
+    "improvement_percent": 47.934642617736706
+  },
+  "feature_category_importance": {
+    "own_vessel": 0.9535926217201407,
+    "historical": 0.020614748033999607,
+    "nearest_neighbor": 0.015933665666327784,
+    "neighborhood": 0.007059686536357015,
+    "temporal": 0.0027992780431749164,
+    "total_situational": 0.0229933522026848
+  }
+}
